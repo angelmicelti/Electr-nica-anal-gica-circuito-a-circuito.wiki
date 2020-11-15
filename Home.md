@@ -1,1 +1,1 @@
-Electrónica analógica circuito a circuito![bitmoji](https://sdk.bitmoji.com/render/panel/cddcd62d-65d4-4557-a349-1a0f3151b7a3-8f95c0c7-3103-4764-bd84-40b317a83a0d-v1.png?transparent=1&palette=1&width=246)
+Electrónica analógica circuito a circuito
